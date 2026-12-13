@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.51.3"
+  version: "0.51.4"
 
 package:
   name: ast-grep-py
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/ast-grep-py/ast_grep_py-${{ version }}.tar.gz
-  sha256: 3cb69eaef05739cff7e220a4c630cb2872ef201fc8413bce702f3be670e827e9
+  sha256: c44623e9f389cd761fa31756e08db393cefac44c90d0e5e449244bee570451cb
 
 build:
   number: 0
